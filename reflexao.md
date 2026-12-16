@@ -14,8 +14,6 @@
 2. **`git log`.** Também já utilizava.
 3. **`.gitignore`.** Também já utilizava.
 
-1. **`git add .` e `git commit`.** Já usava bastante, antes de conhecer a integração com o GitHub.
-
 ### Dúvidas remanescentes
 
 Como funciona o versionamento em uma empresa, com vários funcionários trabalhando ao mesmo tempo no mesmo projeto?
