@@ -9,6 +9,7 @@ Projeto final do curso de **Fundamentos de Git e GitHub (CEFET-MG)**, criado par
    git clone [https://github.com/angimocha/ProjetoFinal.git](https://github.com/angimocha/ProjetoFinal.git)
 
 ## Estrutura de arquivos
+```text
 ProjetoFinal/
 ├── .gitignore      # Arquivos ignorados pelo Git
 ├── index.html      # Página principal do site
@@ -16,6 +17,7 @@ ProjetoFinal/
 │   └── style.css   # Estilos e layout da página
 ├── reflexao.md     # Reflexão sobre os aprendizados do curso
 └── README.md       # Documentação técnica do repositório
+```
 
 ## Fluxo de trabalho utilizado
 - **Issues:** registro e organização das tarefas antes do desenvolvimento.
